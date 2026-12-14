@@ -1,16 +1,28 @@
 {
   "functions": {
     "api/eclipse.js": {
-      "maxDuration": 30
+      "maxDuration": 60
+    },
+    "api/claude.js": {
+      "maxDuration": 60
     }
   },
   "headers": [
     {
       "source": "/(index|mobile|dashboard).html",
       "headers": [
-        { "key": "Cache-Control", "value": "no-cache, no-store, must-revalidate" },
-        { "key": "Pragma", "value": "no-cache" },
-        { "key": "Expires", "value": "0" }
+        {
+          "key": "Cache-Control",
+          "value": "no-cache, no-store, must-revalidate"
+        },
+        {
+          "key": "Pragma",
+          "value": "no-cache"
+        },
+        {
+          "key": "Expires",
+          "value": "0"
+        }
       ]
     }
   ]
